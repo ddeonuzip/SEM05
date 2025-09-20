@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Csharp\\ejercicio2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96F89966-4786-4B13-B6CB-EF4CC0A226A3}|..\\ejercicio2\\ejercicio2.pyproj|C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio2\\ejercicio2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8217F1-24AB-4FF7-977F-D4D99FA3B1AE}|ejercicio1.pyproj|C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio1\\ejercicio1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1E8217F1-24AB-4FF7-977F-D4D99FA3B1AE}|ejercicio1.pyproj|solutionrelative:ejercicio1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Csharp\\ejercicio2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Csharp\\ejercicio2\\Program.cs",
+              "ToolTip": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Csharp\\ejercicio2\\Program.cs",
+              "RelativeToolTip": "..\\..\\Csharp\\ejercicio2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:32:02.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejercicio2.py",
+              "DocumentMoniker": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio2\\ejercicio2.py",
+              "RelativeDocumentMoniker": "..\\ejercicio2\\ejercicio2.py",
+              "ToolTip": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio2\\ejercicio2.py",
+              "RelativeToolTip": "..\\ejercicio2\\ejercicio2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-20T21:27:12.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ejercicio1.py",
+              "DocumentMoniker": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio1\\ejercicio1.py",
+              "RelativeDocumentMoniker": "ejercicio1.py",
+              "ToolTip": "C:\\Users\\Maria Fernanda\\OneDrive\\Desktop\\FUNAL_SEM05\\Python\\ejercicio1\\ejercicio1.py",
+              "RelativeToolTip": "ejercicio1.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-20T20:09:25.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

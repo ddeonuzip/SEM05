@@ -1,0 +1,8 @@
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\bin\Debug\ejercicio2.exe.config
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\bin\Debug\ejercicio2.exe
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\bin\Debug\ejercicio2.pdb
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\obj\Debug\ejercicio2.csproj.AssemblyReference.cache
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\obj\Debug\ejercicio2.csproj.CoreCompileInputs.cache
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\obj\Debug\ejercicio2.exe
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\obj\Debug\ejercicio2.pdb
+C:\Users\Maria Fernanda\OneDrive\Desktop\FUNAL_SEM05\Csharp\ejercicio2\obj\Debug\ejercicio2.exe.config
